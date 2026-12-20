@@ -94,12 +94,10 @@ This dashboard transforms sales data into interactive visual insights, helping b
 
 ## 👨‍💻 Author
 
-**Ashish Samudrala**
+**Akshitha Singapuram**
 
 Aspiring Data Analyst | SQL | Python | Excel | Power BI | Tableau
 
-- GitHub: [Add your GitHub profile link](https://github.com/)
-- LinkedIn: [Add your LinkedIn profile link](https://linkedin.com/)
 
 ---
 
